@@ -8,4 +8,4 @@ progress made:
 - Added module controller and created database with modules and courses
 - changed database, some issues with connection
 - connected courses with appropriate modules
-- 
+- added some information to home, contact and about page
