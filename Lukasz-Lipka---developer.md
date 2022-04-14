@@ -7,4 +7,7 @@
 <li>Course controller</li>
 <li>Resolved issues with database</li>
 <li>Update modules information in the database</li>
+<li>Update of layout</li>
+<li>Update of home page</li>
+<li>Update of index pages for courses and modules</li>
 </p>
